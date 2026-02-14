@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Login Page | Caged coder</title>
+</head>
+
+<body>
+  <div class="container" id="container">
+    <div class="form-container sign-up">
+      <form action="#" method="post">
+        <h1 class="title-form">Create Account</h1>
+
+        <input id="su-name" name="name" type="text" placeholder="Name" aria-label="Name" autocomplete="name" required />
+        <input id="su-email" name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="email" required />
+        <input id="su-password" name="password" type="password" placeholder="Password" aria-label="Password" autocomplete="new-password" required />
+        <button type="submit">Sign Up</button>
+        <p class="toggle-text">Already have an account? <a href="#" id="login-link" class="login-link">Sign In</a></p>
+        <span class="signin-text">OR </span>
+
+        <div class="social-icons">
+          <a href="#" class="icon icon-google" aria-label="Continue with Google"><i class="fa-brands fa-google"></i></a>
+          <a href="#" class="icon icon-facebook" aria-label="Continue with Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="icon icon-github" aria-label="Continue with GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="icon icon-linkedin" aria-label="Continue with LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </form>
+    </div>
+    <div class="form-container sign-in">
+      <form action="#" method="post">
+        <h1 class="title-form">Sign In</h1>
+
+        <input id="si-email" name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="email" required />
+        <input id="si-password" name="password" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" required />
+        <a href="#" aria-label="Forgot password">Forget Your Password?</a>
+        <button type="submit">Sign In</button>
+        <p class="toggle-text">Don't have an account? <a href="#" id="register-link" class="register-link">Sign Up</a>
+        </p>
+        <span class="signin-text">OR </span>
+
+        <div class="social-icons">
+
+          <a href="#" class="icon icon-google" aria-label="Continue with Google"><i class="fa-brands fa-google"></i></a>
+          <a href="#" class="icon icon-facebook" aria-label="Continue with Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="icon icon-github" aria-label="Continue with GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="icon icon-linkedin" aria-label="Continue with LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </form>
+    </div>
+    <div class="toggle-container">
+      <div class="toggle">
+        <div class="toggle-panel toggle-left">
+          <h1>Welcome Back!</h1>
+          <p>Enter your personal details to use all of site features</p>
+          <button class="hidden" id="login" type="button">Sign In</button>
+        </div>
+        <div class="toggle-panel toggle-right">
+          <h1>Hello, Friend!</h1>
+            <p>
+              Register with your personal details to use all of site features
+            </p>
+            <button class="hidden" id="register" type="button">Sign Up</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
